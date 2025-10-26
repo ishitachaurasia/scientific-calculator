@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="calculator">
+    <header>
+      <h1>Scientific Calculator</h1>
+      <div class="mode">
+        <button id="toggle-angle">DEG</button>
+      </div>
+    </header>
+    <div class="display">
+      <input id="expr" type="text" placeholder="0" spellcheck="false" autocomplete="off">
+      <div id="result">= 0</div>
+    </div>
+    <div class="buttons">
+      <!-- row 1 -->
+      <button data-action="clear">C</button>
+      <button data-action="back">⌫</button>
+      <button data-value="(">(</button>
+      <button data-value=")">)</button>
+
+      <!-- row 2 -->
+      <button data-value="sin(">sin</button>
+      <button data-value="cos(">cos</button>
+      <button data-value="tan(">tan</button>
+      <button data-value="^">^</button>
+
+      <!-- row 3 -->
+      <button data-value="asin(">asin</button>
+      <button data-value="acos(">acos</button>
+      <button data-value="atan(">atan</button>
+      <button data-value="**">**</button>
+
+      <!-- row 4 -->
+      <button data-value="ln(">ln</button>
+      <button data-value="log(">log</button>
+      <button data-value="sqrt(">√</button>
+      <button data-value="!">!</button>
+
+      <!-- row 5 -->
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button data-value="/">÷</button>
+
+      <!-- row 6 -->
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button data-value="*">×</button>
+
+      <!-- row 7 -->
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button data-value="-">−</button>
+
+      <!-- row 8 -->
+      <button data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button data-value="pi">π</button>
+      <button data-value="+">+</button>
+
+      <!-- row 9 -->
+      <button id="ans" data-action="ans">Ans</button>
+      <button data-value="e">e</button>
+      <button data-action="equals" id="equals">=</button>
+    </div>
+    <footer>
+      <small>Open-source · Save to GitHub</small>
+    </footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
